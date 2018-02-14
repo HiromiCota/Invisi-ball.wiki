@@ -5,9 +5,6 @@ Core gameplay - A ball must travel from point A to point B to clear a stage. Eac
 
 Planning:
 To implement:
-*  Ball movement
-  *  Gravity
-  *  Player control
 *  Reset level
 *  Victory fanfare
 *  Gravity powered ball drop level
